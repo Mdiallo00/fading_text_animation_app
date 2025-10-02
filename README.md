@@ -1,0 +1,1 @@
+# fading_text_animation_app
